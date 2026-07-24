@@ -19,7 +19,7 @@ A simple calculator built using HTML, CSS, and JavaScript.
 
 ## Screenshot
 
-(screenshot.png)
+![Calculator Screenshot](Screenshot.png)
 
 ## Author
 
