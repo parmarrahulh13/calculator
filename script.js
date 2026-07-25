@@ -81,7 +81,7 @@ layout.forEach((row) => {
         waitingForSecondNumber = true;
       } else if (value === "AC") {
         screen.textContent = "0";
-      } else if (value === "<*)") {
+      } else if (value === "backspace") {
         screen.textContent = screen.textContent.slice(0, -1);
       } else {
         if (waitingForSecondNumber) {
